@@ -1,0 +1,10 @@
+*
+!*/
+!*.cpp
+!*.md
+!*.png
+!.gitignore
+.vs/
+x64/
+Debug/
+Release/

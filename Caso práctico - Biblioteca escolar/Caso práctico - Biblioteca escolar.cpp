@@ -52,11 +52,11 @@ int main()
     libro2.mostrarinfo();
     libro3.mostrarinfo();
 
-    //Ete bloque lo que hace es mostrar como se veria si un libro ha sido prestado
-
-    cout << "\n\t--- Probando prestamo ---\n";
-    libro1.mostrarinfo();  
-    libro1.prestar();     
+// Este bloque presta el libro y luego muestra su estado actualizado
+ cout << "\n\t--- Probando prestamo ---\n";
+ libro1.prestar();
+ libro1.mostrarinfo();  
+  
    
 
 }

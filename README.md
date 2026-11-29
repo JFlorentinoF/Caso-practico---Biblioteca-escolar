@@ -38,7 +38,7 @@ Este programa en C++ permite registrar y mostrar información de los libros de u
 ![prueba1](https://github.com/JFlorentinoF/Caso-practico---Biblioteca-escolar/blob/f851b8b72c4be4b3fcb23c6d0fbf38550bbe0ee3/Screenshot%202026-11-28%20201949.png)
 ### Prueba 2: Préstamo de un libro y actualización de su estado
 
-![prueba2](https://github.com/JFlorentinoF/Caso-practico---Biblioteca-escolar/blob/f851b8b72c4be4b3fcb23c6d0fbf38550bbe0ee3/Screenshot%202026-11-28%20201501.png)
+![prueba2](https://github.com/JFlorentinoF/Caso-practico---Biblioteca-escolar/blob/95f0da1850c85845fbd068bbabef6e9dfe4abdf0/Screenshot%202026-11-28%20203632.png)
 
 ## 6. Estructuras utilizadas y su función
 
